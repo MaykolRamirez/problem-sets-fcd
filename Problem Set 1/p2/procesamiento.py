@@ -1,4 +1,8 @@
 # ============================================================
+# ENTENDIENDO LOS DATOS
+# ============================================================
+
+# ============================================================
 # LIMPIEZA, SELECCIÓN Y GENERACIÓN DE INDICADORES
 # DE LA ENAHO – MÓDULO 1 (2019–2025)
 # ============================================================
@@ -270,6 +274,26 @@ if summary_list:
 else:
     print("No hay información para generar el cuadro.")
 
+
+# ============================================================
+# PREGUNTAS 
+# ============================================================
+
+# 1. ¿Cómo altera esto nuestro problema? ¿Cuáles son las variables que podemos utilizar?
+#    Transforma el problema en un modelo de clasificación binaria (riesgo operativo)
+#    para predecir la probabilidad de 'No Respuesta'. Solo podemos usar variables 
+#    preexistentes de marco muestral y ubicación: 'ubigeo' (dep/prov), 'dominio' (región), 
+#    'estrato'/'area' (urbano/rural) y 'mes' (trimestre).
+
+# 2. Observa el módulo 2: ¿podemos utilizarlo?
+#    No. El Módulo 2 registra datos demográficos obtenidos solo durante la entrevista. 
+#    Si hay 'No Respuesta', dichos datos no se recolectan. Usarlo causaría 'data leakage' 
+#    (fuga de datos), ya que la ausencia de información del Módulo 2 es consecuencia del target.
+
+
+# ============================================================
+# TRANSFORMANDO DATOS
+# ============================================================
 
 # ============================================================
 # TRANSFORMACIÓN Y GENERACIÓN DE INDICADORES DE NO RESPUESTA
