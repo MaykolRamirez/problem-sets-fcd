@@ -1,66 +1,42 @@
-# problem-sets-fcd
+# Data Science & Software Engineering - Problem Sets
 
-## Descripción
-
-Este repositorio contiene el desarrollo del **Problem Set 1**, dividido en dos partes:
-
-- **P1:** análisis metodológico de procesos de Ciencia de Datos.
-- **P2:** procesamiento y transformación de datos de la ENAHO.
+¡Bienvenido! Este repositorio recopila proyectos prácticos que van desde el **análisis metodológico y procesamiento masivo de datos** hasta la **arquitectura e implementación de sistemas**.
 
 ---
 
-## P1 — Análisis metodológico
+## ¿Qué vas a encontrar aquí?
 
-En esta sección se analiza el modelo **CRISP-DM** y se compara con el enfoque **Data Science Trajectories (DST)**.
-
-Además, se utiliza **Michelangelo de Uber** como caso de estudio para identificar cómo las metodologías tradicionales de minería de datos se relacionan con plataformas modernas de Machine Learning y Ciencia de Datos.
-
-El desarrollo se encuentra en:
-
-`Problem Set 1/p1/CRISP-DM.md`
+### [Problem Set 1](./Problem%20Set%201) — Data Science & ETL
+Análisis metodológico de Ciencia de Datos y pipeline de procesamiento con datos reales.
+* **Metodología (P1):** Comparación entre **CRISP-DM** y **Data Science Trajectories (DST)**, tomando como caso de estudio a **Michelangelo de Uber**.
+* **Procesamiento de datos (P2):** Pipeline en Python para limpiar, estandarizar y transformar microdatos de la **ENAHO (2019–2025)**, calculando tasas de no respuesta y agregaciones geográficas.
+* **Tecnologías:** `Python`, `Pandas`, `CRISP-DM`.
 
 ---
 
-## P2 — Procesamiento de datos ENAHO
-
-En esta sección se realiza el procesamiento del **Módulo 1 de la ENAHO**, utilizando información correspondiente al período **2019–2025**.
-
-El procesamiento incluye:
-
-- Lectura y preparación de archivos CSV.
-- Limpieza y estandarización de variables.
-- Selección de variables relevantes.
-- Generación de porcentajes de la variable `result`.
-- Transformación de datos para los años 2024 y 2025.
-- Creación de una variable `target` para identificar la no respuesta.
-- Generación de variables geográficas, urbano/rural y temporales.
-- Cálculo de estadísticas agregadas de la tasa de no respuesta.
-
-El desarrollo se encuentra en:
-
-`Problem Set 1/p2/procesamiento.py`
+### [Problem Set 3](./Problem%20Set%203) — Sistema de Gestión de Biblioteca
+Aplicación interactiva construida bajo un diseño limpio por capas (**CLI + Lógica + SQLite**).
+* **Base de datos autosuficiente:** Implementación con **SQLite** (vistas, triggers y transacciones ACID).
+* **Funcionalidades:** Registro inteligente de libros (incremento de stock y deduplicación de autores sin distención de acentos o mayúsculas), búsqueda flexible en el catálogo y gestión de usuarios.
+* **Diseño avanzado:** Propuesta para el control de transacciones en la gestión de préstamos concurrentes.
+* **Tecnologías:** `Python`, `SQLite`, `SQL`.
 
 ---
 
-## Tecnologías utilizadas
+## Estructura
 
-- **Python**
-- **Pandas**
-- Archivos **CSV**
+¿Quieres probar el sistema de biblioteca interactivo inmediatamente? Solo clona el repo y corre:
 
----
+```bash
+cd "Problem Set 3"
+python menu.py
 
-## Estructura del repositorio
-
-```text
-problem-sets-fcd/
+.
+├── Problem Set 1/
+│   ├── p1/                 # Análisis metodológico (CRISP-DM vs DST)
+│   └── p2/                 # Pipeline de procesamiento de datos ENAHO
 │
-├── README.md
-│
-└── Problem Set 1/
-    │
-    ├── p1/
-    │   └── CRISP-DM.md
-    │
-    └── p2/
-        └── procesamiento.py
+└── Problem Set 3/
+    ├── database.py         # Conexión, triggers, vistas y SQL
+    ├── biblioteca.py       # Lógica del negocio
+    └── menu.py             # Menú interactivo en terminal
