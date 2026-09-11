@@ -23,20 +23,29 @@ Aplicación interactiva construida bajo un diseño limpio por capas (**CLI + Ló
 
 ---
 
+### [Problem Set 4](./Problem%20Set%204) — SQL Analítico e Indicadores (Censo 2017)
+Cálculo de indicadores sociodemográficos a partir de los microdatos del **Censo de Población y Vivienda 2017 (INEI)** para la región Amazonas, usando **DuckDB** sobre archivos de vivienda, hogar y población.
+* **Indicadores:** % de niños de 0 a 5 años en hogares sin conexión a la red pública de desagüe, % de afiliación a seguro de salud por grupo etario, y tasa de empleo de la población en edad de trabajar (15-64 años).
+* **Pipeline:** Conversión de microdatos `.dta` (Stata) a Parquet y consultas SQL analíticas ejecutadas con DuckDB.
+* **Tecnologías:** `Python`, `Pandas`, `DuckDB`, `SQL`.
+
+---
+
 ## Estructura
 
-¿Quieres probar el sistema de biblioteca interactivo inmediatamente? Solo clona el repo y corre:
-
-```bash
-cd "Problem Set 3"
-python menu.py
-
+```
 .
 ├── Problem Set 1/
 │   ├── p1/                 # Análisis metodológico (CRISP-DM vs DST)
 │   └── p2/                 # Pipeline de procesamiento de datos ENAHO
 │
-└── Problem Set 3/
-    ├── database.py         # Conexión, triggers, vistas y SQL
-    ├── biblioteca.py       # Lógica del negocio
-    └── menu.py             # Menú interactivo en terminal
+├── Problem Set 3/
+│   ├── database.py         # Conexión, triggers, vistas y SQL
+│   ├── biblioteca.py       # Lógica del negocio
+│   └── menu.py             # Menú interactivo en terminal
+│
+└── Problem Set 4/
+    ├── data/     # carpeta generada automáticamente
+    ├── cpv.py    # Consultas y resultados
+    └── README.md
+```
